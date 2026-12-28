@@ -1,0 +1,14 @@
+{
+  "name": "@yann/dsh-kb-selector",
+  "version": "0.3.0",
+  "description": "按对话选择 WeKnora 知识库，优先检索 Wiki 或仅依据选库作答。",
+  "private": true,
+  "type": "module",
+  "engines": {"dsh": "0.4.0-alpha.1"},
+  "exports": {".": "./index.js", "./client": "./client.js", "./package.json": "./package.json", "./locale/*.json": "./locale/*.json", "./icon": "./icon.svg", "./icon.svg": "./icon.svg"},
+  "files": ["index.js", "session.js", "bridge.js", "scope.js", "client.js", "icon.svg", "locale/*.json", "cordis.patch.yml", "docs"],
+  "dsh": {
+    "bundle": {"patch": "./cordis.patch.yml"},
+    "client": {"platform": "web", "immediately": true, "inject": ["@deepseek-ai/dsh-api-remotes", "@deepseek-ai/dsh-client-ui-slots", "@deepseek-ai/dsh-client-locale", "@deepseek-ai/dsh-client-ui-conversation"]}
+  }
+}
